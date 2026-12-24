@@ -14,6 +14,7 @@ lastpage: vii
 page: i-vii
 order: 0
 cycles: false
+bibtex_author: Cuay{\'{a}}huitl, Heriberto and Dethlefs, Nina and Frommberger, Lutz and Van Otterlo, Martijn and Pietquin, Olivier
 author:
 - given: Heriberto
   family: Cuayáhuitl
